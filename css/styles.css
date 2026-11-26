@@ -1,0 +1,44 @@
+.card-img-top {
+  height: 290px;
+  object-fit: cover;
+  background-color: #e9ecef;
+}
+
+.show-card {
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.show-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.14);
+}
+
+.editor-pick-card {
+  border: 2px solid #ffc107 !important;
+}
+
+.modal-poster {
+  max-height: 340px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.custom-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  z-index: 1050;
+}
+
+.custom-modal-box {
+  width: 100%;
+  max-width: 760px;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+}
